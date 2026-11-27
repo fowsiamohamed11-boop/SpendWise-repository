@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise - Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SpendWise</h1>
+        <p>Manage your money wisely!</p>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Expense Tracker</h2>
+
+            <form id="expense-form">
+                <input type="text" id="expense-name" placeholder="Expense name" required>
+
+                <input type="number" id="expense-amount" placeholder="Amount (KSh)" min="0.01" step="0.01" required>
+
+                <button type="submit">Add Expense</button>
+            </form>
+
+            <h3>Your Expenses</h3>
+            <ul id="expense-list"></ul>
+
+            <h3>Total Expenses</h3>
+            <p id="total">KSh 0.00</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SpendWise. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
